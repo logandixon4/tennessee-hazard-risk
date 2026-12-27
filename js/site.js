@@ -52,9 +52,12 @@ document.addEventListener("DOMContentLoaded", () => {
         return document.documentElement.getAttribute("data-theme") === "light";
     }
 
-    // The button names the mode it switches to
+    // The button shows only an icon (see styles.css), so its label is what screen readers
+    // announce, and the title is the tooltip shown on hover
     function updateThemeButton() {
-        themeButton.textContent = isLight() ? "Dark mode" : "Light mode";
+        const label = isLight() ? "Switch to dark mode" : "Switch to light mode";
+        themeButton.setAttribute("aria-label", label);
+        themeButton.title = label;
         themeButton.setAttribute("aria-pressed", String(isLight()));
     }
 
