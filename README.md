@@ -14,7 +14,10 @@ An interactive web map of FEMA's National Risk Index for every census tract in T
 - Shows a popup with each tract's ratings, including one for every hazard type.
 - Shares the current view as a link, and downloads it as an image with a title, legend, north arrow and the clicked tract's ratings.
 - Lists only the hazards that have ratings in Tennessee, checked against the live data when the page loads.
-- Includes search, measurement tools, a basemap gallery, dark and light modes, and a layout for phones.
+- Opens on satellite imagery with labels, with search, measurement tools, a layer list and a basemap gallery.
+- Switches between dark and light modes with a sun/moon button, following the device's setting by default. The map's own controls switch with it.
+- Adapts to phones: a collapsible menu, a legend and tool help that start closed, and downloaded images whose caption fits the screen width.
+- Describes the current map view in text for screen readers.
 
 ## Built with
 
@@ -28,9 +31,9 @@ An interactive web map of FEMA's National Risk Index for every census tract in T
 |---|---|
 | `index.html` | Page content and the map |
 | `css/styles.css` | Layout, colors and themes |
-| `js/site.js` | Dark/light mode and the mobile menu |
+| `js/site.js` | Dark/light mode, the mobile menu, and opening the legend and tool help on wide screens |
 | `js/main.js` | Map layer, rendering, queries, popups, sharing and image download |
-| `images/` | Photos, favicon and link-preview image |
+| `images/` | Disaster photos, top-of-page photo, favicon and link-preview image |
 | `README.md` | This file |
 
 ## Data
